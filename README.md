@@ -73,3 +73,13 @@ Nếu bạn muốn gỡ cài đặt module, thực hiện các bước sau:
 ---
 
 Cảm ơn bạn đã sử dụng các module Magisk của chúng tôi! Nếu bạn có bất kỳ câu hỏi nào hoặc gặp vấn đề khi cài đặt, vui lòng tạo issue trên trang GitHub của chúng tôi hoặc liên hệ qua các kênh hỗ trợ.
+
+---
+
+## ☕ Buy me a coffee
+
+Nếu dự án này hữu ích với bạn, hãy mời mình một ly cà phê để ủng hộ việc duy trì và phát triển dự án. Cảm ơn bạn!
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/lowji194/lowji194/main/assets/donate-qr.svg"><img src="https://raw.githubusercontent.com/lowji194/lowji194/main/assets/donate-qr.svg" width="300" alt="Donate — scan the QR code"></a>
+</p>
