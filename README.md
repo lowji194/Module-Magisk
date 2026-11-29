@@ -1,83 +1,42 @@
-[![🇻🇳 Tiếng Việt](https://img.shields.io/badge/Ngôn_ngữ-Tiếng_Việt-red?style=for-the-badge&logo=Google%20Translate)](README-VI.md)
----
-# Magisk Module Installation Guide
+# Android Developer Modules for Magisk
 
-Magisk is a powerful tool for rooting Android devices without changing the system. You can install Magisk modules to add new features to your device. Here are instructions for installing two prominent Magisk modules.
+Two packaged Magisk modules intended for development and test devices: AutoTCP and Auto ADB Enable.
 
-## Module Introduction
+[Tiếng Việt](README-VI.md) · [Issues](https://github.com/lowji194/Module-Magisk/issues)
 
-### 1. [AutoTCP](https://github.com/lowji194/Module-Magisk/raw/refs/heads/main/AutoTCP.zip)
+> [!WARNING]
+> These modules modify Android debugging behavior. They may weaken device security. Use only on dedicated devices you own, disconnected from untrusted networks, and review the archive contents before installation.
 
-The **AutoTCP** module automatically opens a TCP connection over port **5555**. This is useful if you want to set up a wireless ADB connection or for other development purposes without having to manually open the connection each time.
+## Module catalog
 
-- **Features**:
-- Automatically opens port **TCP 5555**.
-- Convenient for developing and testing ADB connections over the network.
+| Archive | Intended purpose |
+| --- | --- |
+| [AutoTCP.zip](AutoTCP.zip) | ADB-over-TCP configuration for development devices |
+| [Auto_ADB_Enable.zip](Auto_ADB_Enable.zip) | Modification of ADB behavior at boot |
 
-- **Download**: [Download AutoTCP.zip](https://github.com/lowji194/Module-Magisk/raw/refs/heads/main/AutoTCP.zip)
+The archives contain Magisk installation metadata and device-level scripts or components. They are legacy packages; current Android and Magisk compatibility has not been verified.
 
-### 2. [Auto ADB Enable](https://github.com/lowji194/Module-Magisk/raw/refs/heads/main/Auto_ADB_Enable.zip)
+## Requirements and preparation
 
-The **Auto ADB Enable** module automatically confirms and enables ADB connection when the device boots. This saves time as you do not need to manually enable ADB every time you reboot the device.
+- A dedicated test device with a working Magisk installation.
+- A complete backup and a documented recovery procedure.
+- A verified compatible Android version and device architecture.
+- A trusted development network.
 
-- **Features**:
-- Automatically enable ADB mode when the device boots.
+Read the [official Magisk documentation](https://github.com/topjohnwu/Magisk) for current module installation and recovery procedures.
 
-- Convenient for developers or those who frequently use ADB.
+## Evaluation and rollback
 
-- **Download**: [Download Auto ADB Enable.zip](https://github.com/lowji194/Module-Magisk/raw/refs/heads/main/Auto_ADB_Enable.zip)
+Review the module files before installation and test on one disposable device first. Keep normal debugging authorization protections enabled. Verify that the device boots normally and that no debugging service is reachable from untrusted networks. Disable or remove the module through Magisk if it causes unexpected behavior, and reboot.
 
-## Installation Steps
+Do not install these modules on production, personal daily-driver or third-party devices. ADB access can allow privileged actions on a rooted device.
 
-### Requirements
-- The device is **rooted** with **Magisk**.
+## Troubleshooting and reporting
 
-- **Magisk Manager** is installed on the device.
+Provide the device model, Android version, Magisk version, module name and a sanitized boot or installation log when reporting a problem. Never share personal device identifiers or debugging credentials.
 
-### 1. **Install Magisk** (if not already installed)
-- Download **Magisk Manager** from [Magisk GitHub](https://github.com/topjohnwu/Magisk).
+## License and attribution
 
-- Install **Magisk** via **Magisk Manager**.
+No standalone repository license is supplied. Individual archives may contain separate upstream components and terms. Review their attribution before redistribution.
 
-- Make sure the device is **rooted** successfully.
-
-### 2. **Download Magisk Module**
-- Download the **module file** you want to install from the link above (AutoTCP or Auto ADB Enable).
-
-### 3. **Install Modules via Magisk Manager**
-1. Open **Magisk Manager**.
-2. Go to the **Modules** tab.
-3. Tap the **+** icon to add the module.
-4. Select the **.zip`** file you downloaded.
-5. Tap **Install** and wait for the installation to complete.
-
-### 4. **Reboot Device**
-After successful installation, **reboot device** to enable the module.
-
-### 5. **Check Module**
-Back to **Magisk Manager**, in the **Modules** tab, you can check if the module is installed and working.
-
-## Uninstall Module
-
-If you want to uninstall the module, follow these steps:
-1. Open **Magisk Manager**.
-2. Go to the **Modules** tab.
-
-3. Select the module you want to remove.
-
-4. Tap the **trash** icon and confirm.
-
-## Note
-- Please **backup** important data before making any changes.
-
-- Read the module documentation carefully if any additional configuration is required.
-
-- If your device crashes after installing the module, you can **disable** or **remove** the module via Magisk Manager.
-
-## References
-- [Magisk GitHub Page](https://github.com/topjohnwu/Magisk)
-- [XDA Magisk Forum](https://forum.xda-developers.com/f/magisk.6100/)
-
----
-
-Thank you for using our Magisk modules! If you have any questions or encounter problems during installation, please create an issue on our GitHub page or contact us via our support channels.
+Maintained by [lowji194](https://github.com/lowji194).
