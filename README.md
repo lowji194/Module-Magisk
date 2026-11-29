@@ -1,85 +1,83 @@
-[![🇺🇸 English](https://img.shields.io/badge/Language-English-blue?style=for-the-badge&logo=Google%20Translate)](README-EN.md)
+[![🇻🇳 Tiếng Việt](https://img.shields.io/badge/Ngôn_ngữ-Tiếng_Việt-red?style=for-the-badge&logo=Google%20Translate)](README-VI.md)
 ---
-# Hướng Dẫn Cài Đặt Module Magisk
+# Magisk Module Installation Guide
 
-Magisk là một công cụ mạnh mẽ để root thiết bị Android mà không làm thay đổi hệ thống. Bạn có thể cài đặt các module Magisk để bổ sung tính năng mới cho thiết bị của mình. Dưới đây là hướng dẫn cài đặt hai module Magisk nổi bật.
+Magisk is a powerful tool for rooting Android devices without changing the system. You can install Magisk modules to add new features to your device. Here are instructions for installing two prominent Magisk modules.
 
-## Giới Thiệu Các Module
+## Module Introduction
 
 ### 1. [AutoTCP](https://github.com/lowji194/Module-Magisk/raw/refs/heads/main/AutoTCP.zip)
 
-Module **AutoTCP** tự động mở kết nối TCP qua cổng **5555**. Điều này rất hữu ích nếu bạn muốn thiết lập kết nối ADB không dây hoặc cho các mục đích phát triển khác mà không phải thủ công mở kết nối mỗi lần.
+The **AutoTCP** module automatically opens a TCP connection over port **5555**. This is useful if you want to set up a wireless ADB connection or for other development purposes without having to manually open the connection each time.
 
-- **Tính năng**:
-  - Tự động mở cổng **TCP 5555**.
-  - Tiện lợi khi phát triển và kiểm tra kết nối ADB qua mạng.
+- **Features**:
+- Automatically opens port **TCP 5555**.
+- Convenient for developing and testing ADB connections over the network.
 
-- **Tải về**: [Tải AutoTCP.zip](https://github.com/lowji194/Module-Magisk/raw/refs/heads/main/AutoTCP.zip)
+- **Download**: [Download AutoTCP.zip](https://github.com/lowji194/Module-Magisk/raw/refs/heads/main/AutoTCP.zip)
 
 ### 2. [Auto ADB Enable](https://github.com/lowji194/Module-Magisk/raw/refs/heads/main/Auto_ADB_Enable.zip)
 
-Module **Auto ADB Enable** tự động xác nhận và kích hoạt kết nối ADB khi thiết bị khởi động. Điều này giúp tiết kiệm thời gian khi bạn không cần phải thủ công bật ADB mỗi khi khởi động lại thiết bị.
+The **Auto ADB Enable** module automatically confirms and enables ADB connection when the device boots. This saves time as you do not need to manually enable ADB every time you reboot the device.
 
-- **Tính năng**:
-  - Tự động bật chế độ ADB khi thiết bị khởi động.
-  - Tiện lợi cho các nhà phát triển hoặc những ai thường xuyên sử dụng ADB.
+- **Features**:
+- Automatically enable ADB mode when the device boots.
 
-- **Tải về**: [Tải Auto ADB Enable.zip](https://github.com/lowji194/Module-Magisk/raw/refs/heads/main/Auto_ADB_Enable.zip)
+- Convenient for developers or those who frequently use ADB.
 
-## Các Bước Cài Đặt
+- **Download**: [Download Auto ADB Enable.zip](https://github.com/lowji194/Module-Magisk/raw/refs/heads/main/Auto_ADB_Enable.zip)
 
-### Yêu Cầu
-- Thiết bị **đã root** bằng **Magisk**.
-- **Magisk Manager** đã được cài đặt trên thiết bị.
+## Installation Steps
 
-### 1. **Cài Đặt Magisk** (nếu chưa cài)
-- Tải **Magisk Manager** từ [Magisk GitHub](https://github.com/topjohnwu/Magisk).
-- Cài đặt **Magisk** thông qua **Magisk Manager**.
-- Đảm bảo thiết bị đã được **root** thành công.
+### Requirements
+- The device is **rooted** with **Magisk**.
 
-### 2. **Tải Module Magisk**
-- Tải **tệp module** mà bạn muốn cài đặt từ liên kết bên trên (AutoTCP hoặc Auto ADB Enable).
+- **Magisk Manager** is installed on the device.
 
-### 3. **Cài Đặt Module Qua Magisk Manager**
-1. Mở **Magisk Manager**.
-2. Chuyển đến tab **Modules**.
-3. Nhấn biểu tượng **+** để thêm module.
-4. Chọn **tệp `.zip`** bạn đã tải xuống.
-5. Nhấn **Cài Đặt** và đợi quá trình cài đặt hoàn tất.
+### 1. **Install Magisk** (if not already installed)
+- Download **Magisk Manager** from [Magisk GitHub](https://github.com/topjohnwu/Magisk).
 
-### 4. **Khởi Động Lại Thiết Bị**
-Sau khi cài đặt thành công, **khởi động lại thiết bị** để module được kích hoạt.
+- Install **Magisk** via **Magisk Manager**.
 
-### 5. **Kiểm Tra Module**
-Quay lại **Magisk Manager**, trong tab **Modules**, bạn có thể kiểm tra xem module đã được cài đặt và hoạt động hay chưa.
+- Make sure the device is **rooted** successfully.
 
-## Gỡ Cài Đặt Module
+### 2. **Download Magisk Module**
+- Download the **module file** you want to install from the link above (AutoTCP or Auto ADB Enable).
 
-Nếu bạn muốn gỡ cài đặt module, thực hiện các bước sau:
-1. Mở **Magisk Manager**.
-2. Chuyển đến tab **Modules**.
-3. Chọn module bạn muốn gỡ bỏ.
-4. Nhấn biểu tượng **thùng rác** và xác nhận.
+### 3. **Install Modules via Magisk Manager**
+1. Open **Magisk Manager**.
+2. Go to the **Modules** tab.
+3. Tap the **+** icon to add the module.
+4. Select the **.zip`** file you downloaded.
+5. Tap **Install** and wait for the installation to complete.
 
-## Lưu Ý
-- Hãy **sao lưu** dữ liệu quan trọng trước khi thực hiện bất kỳ thay đổi nào.
-- Đọc kỹ tài liệu của các module nếu có yêu cầu cấu hình thêm.
-- Nếu thiết bị gặp sự cố sau khi cài đặt module, bạn có thể **vô hiệu hóa** hoặc **gỡ bỏ** module thông qua Magisk Manager.
+### 4. **Reboot Device**
+After successful installation, **reboot device** to enable the module.
 
-## Tài Nguyên Tham Khảo
-- [Trang GitHub của Magisk](https://github.com/topjohnwu/Magisk)
-- [Diễn đàn XDA Magisk](https://forum.xda-developers.com/f/magisk.6100/)
+### 5. **Check Module**
+Back to **Magisk Manager**, in the **Modules** tab, you can check if the module is installed and working.
+
+## Uninstall Module
+
+If you want to uninstall the module, follow these steps:
+1. Open **Magisk Manager**.
+2. Go to the **Modules** tab.
+
+3. Select the module you want to remove.
+
+4. Tap the **trash** icon and confirm.
+
+## Note
+- Please **backup** important data before making any changes.
+
+- Read the module documentation carefully if any additional configuration is required.
+
+- If your device crashes after installing the module, you can **disable** or **remove** the module via Magisk Manager.
+
+## References
+- [Magisk GitHub Page](https://github.com/topjohnwu/Magisk)
+- [XDA Magisk Forum](https://forum.xda-developers.com/f/magisk.6100/)
 
 ---
 
-Cảm ơn bạn đã sử dụng các module Magisk của chúng tôi! Nếu bạn có bất kỳ câu hỏi nào hoặc gặp vấn đề khi cài đặt, vui lòng tạo issue trên trang GitHub của chúng tôi hoặc liên hệ qua các kênh hỗ trợ.
-
----
-
-## ☕ Buy me a coffee
-
-Nếu dự án này hữu ích với bạn, hãy mời mình một ly cà phê để ủng hộ việc duy trì và phát triển dự án. Cảm ơn bạn!
-
-<p align="center">
-  <a href="https://raw.githubusercontent.com/lowji194/lowji194/main/assets/donate-qr.svg"><img src="https://raw.githubusercontent.com/lowji194/lowji194/main/assets/donate-qr.svg" width="300" alt="Donate — scan the QR code"></a>
-</p>
+Thank you for using our Magisk modules! If you have any questions or encounter problems during installation, please create an issue on our GitHub page or contact us via our support channels.
