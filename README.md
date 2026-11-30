@@ -35,8 +35,29 @@ Do not install these modules on production, personal daily-driver or third-party
 
 Provide the device model, Android version, Magisk version, module name and a sanitized boot or installation log when reporting a problem. Never share personal device identifiers or debugging credentials.
 
+## Module details and recovery
+
+AutoTCP is documented as configuring ADB over TCP port 5555. Auto ADB Enable modifies boot-time ADB behavior, including the original package's automatic confirmation behavior. These are not ordinary applications; they modify debugging behavior at the system level. The second module includes an adbd component, so compatibility with a particular Android build and CPU architecture is especially important.
+
+Before evaluation, confirm the test device can be recovered without ADB, retain the original boot image where applicable, and inspect module metadata and scripts. Use the official Magisk module-management interface and its documentation for the installed version. Verify module state after reboot and remove the module if the device behaves unexpectedly. Never expose a debugging listener to the Internet or disable authorization protections for production devices.
+
+### Downloads and reference material
+
+- [AutoTCP archive](AutoTCP.zip)
+- [Auto ADB Enable archive](Auto_ADB_Enable.zip)
+- [Official Magisk project](https://github.com/topjohnwu/Magisk)
+- [Magisk community forum](https://forum.xda-developers.com/f/magisk.6100/)
+
+The original README describes installing through the Modules tab and removing via the module-management controls. Exact menus differ between Magisk versions. Check the official recovery instructions before testing an older module.
+
 ## License and attribution
 
 No standalone repository license is supplied. Individual archives may contain separate upstream components and terms. Review their attribution before redistribution.
 
 Maintained by [lowji194](https://github.com/lowji194).
+
+## Support the project
+
+If this project is useful, consider starring the repository, reporting issues or supporting ongoing development.
+
+<p align="center"><a href="https://theloi.io.vn"><img src="https://raw.githubusercontent.com/lowji194/lowji194/main/assets/donate-qr.svg" alt="Support the maintainer" width="240"></a></p>
